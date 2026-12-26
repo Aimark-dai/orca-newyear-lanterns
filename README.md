@@ -7,14 +7,18 @@ Orca 1.4.254+ · 纯数据主题 / Data-only theme · [MIT](LICENSE)
 两尾金鲤游过夜空，沿河的灯影映在终端下方。上图用随包静帧与实际主题合成。<br>
 Two golden koi cross the night sky above a lantern-lit river. The simulation uses the bundled still and theme colors.
 
-## Windows 上看见灯火 · Windows setup
+## 三步启用壁纸（Windows 和 macOS） · Windows and macOS setup in three steps
 
-1. 在 Orca 设置中选择「主机 → 本机」。到「外观」切到深色，把深色主题、图标主题和终端里的配色分别选为「岁夜灯火 · New Year Lanterns」。<br>
+1. 在 Orca 设置中选择「主机 → 本机」（如有）。到「外观」切到深色，把深色主题、图标主题和终端配色分别选为「岁夜灯火 · New Year Lanterns」。<br>
    In Orca Settings, choose **Host → This computer** if shown. Use dark mode in **Appearance**. Select **New Year Lanterns** for the dark theme, icon theme and terminal palette.
 2. 搜索「背景不透明度」，在「终端 → 窗口」填 **`0.82`**，按 Enter。默认值 `1` 会遮住壁纸。<br>
    Search for **Background opacity** under **Terminal → Window**. Enter **`0.82`** and press Enter. The default `1` hides the wallpaper.
-3. 到「Windows 设置 → 个性化 → 颜色」开启「透明效果」，在 Orca 关闭「减少视觉效果」，回到单独的聊天或终端标签页。<br>
-   Turn on **Windows Settings → Personalization → Colors → Transparency effects**. Turn off **Reduce visual effects** in Orca and open a standalone chat or terminal tab.
+3. 在 Orca 设置中关闭「减少视觉效果」，按系统调整透明度，再打开单独的聊天或终端标签页。<br>
+   Turn off **Reduce visual effects** in Orca, adjust transparency for your system, then open a standalone chat or terminal tab.
+   - **Windows** · 在「设置 → 个性化 → 颜色」开启「透明效果」。<br>
+     In **Settings → Personalization → Colors**, turn on **Transparency effects**.
+   - **macOS** · 在「系统设置 → 无障碍（辅助功能）→ 显示」关闭「减少透明度」（也称「降低透明度」）。<br>
+     In **System Settings → Accessibility → Display**, turn off **Reduce transparency**.
 
 ## 安装 · Install
 
@@ -39,13 +43,17 @@ The 132 original SVGs include 72 file icons and closed/open pairs for 29 named f
 
 ## 本地验证 · Local checks
 
-- 清单通过 Orca 公开的 v2 JSON Schema。图标 507 条映射均可解析，16、20 和 64 像素渲染无重复。已用 EGO 查看小尺寸图标和文件树模拟图。<br>
-  The manifest matches Orca’s published v2 JSON Schema. All 507 mappings resolve. Renderings are distinct at 16, 20 and 64 px. Small icons and simulated file trees were reviewed in EGO.
-- 78 个配色键、13 组语法规则。按 0.82 不透明度叠在纯白底上，抽测聊天文字最低 6.36∶1，终端最低 5.35∶1，均达到 WCAG AA 普通文字要求。<br>
-  The app theme defines 78 tokens and 13 syntax rules. At 0.82 opacity over white, sampled chat and terminal text reached minimum contrast ratios of 6.36 to 1 and 5.35 to 1 respectively.
-- Orca 1.4.322 本地运行 `orca plugin validate .`、`orca plugin test .`、`orca plugin check .`，三项均退出 0。四项开发测试仅由测试命令运行，插件不加载脚本。<br>
-  All three local CLI commands exited with code 0 on Orca 1.4.322. All four development tests passed. The plugin loads no scripts.
-- 已在 EGO 对照查看实交壁纸下的 0.82 和全不透明模拟图。Orca 实装和动态播放仍待独立验收。<br>
-  Both the 0.82 and opaque simulations were reviewed in EGO. Installation and playback inside Orca still need independent verification.
+- 清单符合 Orca v2 JSON Schema。507 条图标映射均可解析，132 枚图标在 16、20 和 64 像素下渲染均无重复。<br>
+  The manifest matches Orca’s v2 JSON Schema. All 507 icon mappings resolve, and all 132 icons render distinctly at 16, 20 and 64 px.
+- 主题包含 78 个配色键和 13 组语法规则。以纯白为底、背景不透明度为 `0.82` 时，抽测的聊天和终端文字最低对比度分别为 6.36∶1 和 5.35∶1，均达到 WCAG AA 普通文字对比度要求。<br>
+  The theme defines 78 color tokens and 13 syntax rules. At `0.82` background opacity over white, the sampled chat and terminal text met WCAG AA contrast requirements for normal text, with minimum ratios of 6.36 to 1 and 5.35 to 1 respectively.
+- 在 Orca 1.4.322 上，以下三条命令均执行成功，4 项测试全部通过。<br>
+  All three commands passed on Orca 1.4.322, including all four tests.
+
+```sh
+orca plugin validate .
+orca plugin test .
+orca plugin check .
+```
 
 [MIT License](LICENSE) © 2026 Aimark-dai
