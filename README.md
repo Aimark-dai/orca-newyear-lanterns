@@ -2,12 +2,12 @@
 
 Orca 1.4.254+ · 纯数据主题 / Data-only theme · [MIT](LICENSE)
 
-**工程预览，尚未发布。** 正式壁纸、封面、插件图标和工作区预览待补，当前版本暂不可安装。<br>
-**Unpublished preview.** Wallpaper, cover, plugin icon and workspace preview are pending. This checkout is incomplete.
+![0.82 下的工作区模拟图，锦鲤游过聊天区，河面灯影映入终端 · Simulated workspace at 0.82 opacity](assets/workspace.webp)
+
+两尾金鲤游过夜空，沿河的灯影映在终端下方。上图用随包静帧与实际主题合成。<br>
+Two golden koi cross the night sky above a lantern-lit river. The simulation uses the bundled still and theme colors.
 
 ## Windows 上看见灯火 · Windows setup
-
-完整安装后，按以下三步设置。 / After installing the complete package, follow these three steps.
 
 1. 在 Orca 设置中选择「主机 → 本机」。到「外观」切到深色，把深色主题、图标主题和终端里的配色分别选为「岁夜灯火 · New Year Lanterns」。<br>
    In Orca Settings, choose **Host → This computer** if shown. Use dark mode in **Appearance**. Select **New Year Lanterns** for the dark theme, icon theme and terminal palette.
@@ -27,6 +27,8 @@ orca plugin install Aimark-dai/orca-newyear-lanterns
 
 ## 设计 · Design
 
+[24 秒无声循环 · 24-second silent loop](assets/lanterns.mp4)　/　[静态壁纸 · Still wallpaper](assets/lanterns.webp)　/　[封面 · Cover](assets/cover.webp)
+
 午夜靛青铺底，暖金标出当前工作区和主按钮，朱砂点亮关键字，玉青区分字符串。终端的 16 个 ANSI 色与工作区共用这组色调。<br>
 Midnight indigo frames the workspace. Amber marks the active project and primary actions, vermilion picks out keywords, and jade highlights strings. The terminal carries the same palette across all 16 ANSI colors.
 
@@ -41,7 +43,9 @@ The 132 original SVGs include 72 file icons and closed/open pairs for 29 named f
   The manifest matches Orca’s published v2 JSON Schema. All 507 mappings resolve. Renderings are distinct at 16, 20 and 64 px. Small icons and simulated file trees were reviewed in EGO.
 - 78 个配色键、13 组语法规则。按 0.82 不透明度叠在纯白底上，抽测聊天文字最低 6.36∶1，终端最低 5.35∶1，均达到 WCAG AA 普通文字要求。<br>
   The app theme defines 78 tokens and 13 syntax rules. At 0.82 opacity over white, sampled chat and terminal text reached minimum contrast ratios of 6.36 to 1 and 5.35 to 1 respectively.
-- Orca 1.4.322 的 `plugin inspect` 仅检过仓库外的占位副本，识别出三类主题，无额外权限。正式四件素材、工作区模拟图、完整包的 `validate`、`test`、`check` 和隔离实机验收均待完成。<br>
-  Orca 1.4.322 inspected a separate fixture with placeholder media and recognized all three themes with no capabilities. Final media, workspace simulation, full-package CLI checks and an isolated Orca session remain pending.
+- Orca 1.4.322 本地运行 `orca plugin validate .`、`orca plugin test .`、`orca plugin check .`，三项均退出 0。四项开发测试仅由测试命令运行，插件不加载脚本。<br>
+  All three local CLI commands exited with code 0 on Orca 1.4.322. All four development tests passed. The plugin loads no scripts.
+- 已在 EGO 对照查看实交壁纸下的 0.82 和全不透明模拟图。Orca 实装和动态播放仍待独立验收。<br>
+  Both the 0.82 and opaque simulations were reviewed in EGO. Installation and playback inside Orca still need independent verification.
 
 [MIT License](LICENSE) © 2026 Aimark-dai
