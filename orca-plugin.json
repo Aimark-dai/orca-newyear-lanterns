@@ -1,7 +1,7 @@
 {
   "manifestVersion": 2,
   "id": "newyear-lanterns",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "岁夜灯火 · New Year Lanterns",
   "description": "靛夜灯火动态壁纸、终端配色与灯笼图标。Windows 请把 Orca 终端背景不透明度设为 0.82，开启系统透明效果。Animated lanterns, a dark terminal and file icons. On Windows, set Terminal Background opacity to 0.82 and enable system Transparency effects.",
   "engines": {

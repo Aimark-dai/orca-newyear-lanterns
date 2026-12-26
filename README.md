@@ -4,8 +4,8 @@ Orca 1.4.254+ · 纯数据主题 / Data-only theme · [MIT](LICENSE)
 
 ![0.82 下的工作区模拟图，锦鲤游过聊天区，河面灯影映入终端 · Simulated workspace at 0.82 opacity](assets/workspace.webp)
 
-两尾金鲤游过夜空，沿河的灯影映在终端下方。上图用随包静帧与实际主题合成。<br>
-Two golden koi cross the night sky above a lantern-lit river. The simulation uses the bundled still and theme colors.
+两尾金鲤游过夜空。小金虎在船头提着灯笼，一尾锦鲤伴船而游。<br>
+Two golden koi glide across the night sky. Below, a tiger cub carries a lantern aboard a little boat, with a third koi swimming alongside.
 
 ## 三步启用壁纸（Windows 和 macOS） · Windows and macOS setup in three steps
 
