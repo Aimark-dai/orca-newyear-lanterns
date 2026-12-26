@@ -1,0 +1,57 @@
+{
+  "manifestVersion": 2,
+  "id": "newyear-lanterns",
+  "version": "1.0.0",
+  "name": "岁夜灯火 · New Year Lanterns",
+  "description": "靛夜灯火动态壁纸、终端配色与灯笼图标。Windows 请把 Orca 终端背景不透明度设为 0.82，开启系统透明效果。Animated lanterns, a dark terminal and file icons. On Windows, set Terminal Background opacity to 0.82 and enable system Transparency effects.",
+  "engines": {
+    "orca": ">=1.4.254"
+  },
+  "execution": "data",
+  "repository": "https://github.com/Aimark-dai/orca-newyear-lanterns",
+  "author": {
+    "name": "Aimark-dai",
+    "url": "https://github.com/Aimark-dai"
+  },
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.webp",
+    "alt": "夜色中的新年灯火 · New Year lanterns at night"
+  },
+  "screenshots": [
+    {
+      "path": "assets/workspace.webp",
+      "alt": "靛青色文件树和叠映灯火的终端模拟图 · Simulated file tree and terminal over the lantern wallpaper",
+      "caption": "工作区模拟图 · Workspace simulation · 0.82"
+    },
+    {
+      "path": "assets/icons-preview.webp",
+      "alt": "灯笼文件图标与文件夹开合对照 · Lantern file icons and paired folder states",
+      "caption": "全套图标 · Complete icon set"
+    }
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "newyear-lanterns-dark",
+        "title": "岁夜灯火 · New Year Lanterns",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "newyear-lanterns-terminal",
+        "title": "岁夜灯火 · New Year Lanterns",
+        "path": "themes/terminal.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "newyear-lanterns-icons",
+        "title": "岁夜灯火 · New Year Lanterns",
+        "path": "icons/theme.json"
+      }
+    ]
+  }
+}
